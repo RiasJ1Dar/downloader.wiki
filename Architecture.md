@@ -2,8 +2,11 @@
 
 ![Схема](https://raw.githubusercontent.com/RiasJ1Dar/downloader/master/docs/architecture.png)
 
-Інтерактивна версія — `docs/architecture.html` у репозиторії: завантажте файл
-і відкрийте в браузері. Джерело — `docs/architecture.json`.
+Інтерактивна версія: [відкрити в браузері](https://riasj1dar.github.io/downloader/architecture.html)
+· [English](https://riasj1dar.github.io/downloader/architecture.en.html).
+Джерело схеми — `docs/architecture.json` і `docs/architecture.en.json`:
+кожна мова має власне джерело, бо переклад поверх готового HTML розходився б
+із ним непомітно після першої ж правки.
 
 ## Два процеси, а не один
 

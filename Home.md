@@ -5,12 +5,15 @@ HLS/DASH, YouTube. Аналог IDM та Ant Download Manager.
 
 ![Архітектура](https://raw.githubusercontent.com/RiasJ1Dar/downloader/master/docs/architecture.png)
 
+Інтерактивна схема: [відкрити в браузері](https://riasj1dar.github.io/downloader/architecture.html)
+· [English](https://riasj1dar.github.io/downloader/architecture.en.html)
+
 ## Розділи
 
-- **[[Встановлення|Installation]]** — два інсталятори, ffmpeg, чому LGPL.
-- **[[Командний рядок|CLI]]** — усі команди `dl`.
-- **[[Архітектура|Architecture]]** — з чого складається і чому саме так.
-- **[[Розробка|Development]]** — збірка, тести, правила коду.
+- **[[Installation|Встановлення]]** — два інсталятори, ffmpeg, чому LGPL.
+- **[[CLI|Командний рядок]]** — усі команди `dl`.
+- **[[Architecture|Архітектура]]** — з чого складається і чому саме так.
+- **[[Development|Розробка]]** — збірка, тести, правила коду.
 
 ## Що вміє
 
@@ -36,6 +39,23 @@ HLS/DASH, YouTube. Аналог IDM та Ant Download Manager.
   запуску;
 - **перевірки на широкому наборі сайтів** — HLS і DASH перевірені на
   кількох живих потоках, не на десятках.
+
+## Ліцензія
+
+[GNU General Public License v3.0 або новіша](https://github.com/RiasJ1Dar/downloader/blob/master/LICENSE).
+
+Програмою можна вільно користуватися, вивчати її й ділитися нею. Хто поширює
+змінену версію — відкриває вихідний код змін під тією самою ліцензією.
+Закритий продукт із цього коду зробити не вийде.
+
+Сторонні складові — бібліотеки Rust і .NET, ffmpeg, yt-dlp — під власними
+ліцензіями, перелік у
+[THIRD-PARTY-NOTICES.txt](https://github.com/RiasJ1Dar/downloader/blob/master/THIRD-PARTY-NOTICES.txt).
+Конфліктів із GPL серед них немає: усі пермісивні або MPL-2.0.
+
+Внески приймаються з прийнятою
+[угодою контриб'ютора](https://github.com/RiasJ1Dar/.github/blob/main/CLA.md) —
+докладніше в [[Development|Розробці]].
 
 ## Чого тут немає
 
